@@ -66,3 +66,15 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Local banking data
+Clients.txt
+Users.txt
+
+# Visual Studio files
+.vs/
+x64/
+*.vcxproj.user
+
+# Temporary files
+0
