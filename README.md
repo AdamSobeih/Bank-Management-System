@@ -61,9 +61,20 @@ The project focuses on applying programming fundamentals, problem-solving skills
 
 ## Getting Started
 
-Compile and run `Bank.cpp` using a C++ compiler on Windows.
+1. Download or clone this repository.
+2. Copy `Users.example.txt` and rename the copy to `Users.txt`.
+3. Copy `Clients.example.txt` and rename the copy to `Clients.txt`.
+4. Compile and run `Bank.cpp` on Windows using a C++ compiler.
+5. Make sure the data files are in the program's working directory.
+6. Log in using the demo credentials below.
 
-A local `Users.txt` file containing test user records is required to log in. Local data files are intentionally excluded from this repository for privacy.
+### Demo Login
+
+- Username: `Admin`
+- Password: `demo-only`
+
+All sample data is fictional and intended for educational purposes only. Do not use real banking information or passwords.
+
 
 ## Future Improvements
 
